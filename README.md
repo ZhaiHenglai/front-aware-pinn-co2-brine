@@ -2,7 +2,7 @@
 
 Repository: <https://github.com/ZhaiHenglai/front-aware-pinn-co2-brine>
 
-This repository contains the manuscript-specific H/K training and evaluation source, figure-generation source, 20 sanitized K run configurations, portable Slurm templates, tests, environment information and external-asset metadata for the EMS manuscript. It excludes all large tensors, checkpoints and native IC-FERST output. Processed and figure-source datasets are deposited in the linked Zenodo records.
+This repository contains the manuscript-specific H/K training and evaluation source, figure-generation source, 20 sanitized K run configurations, portable Slurm templates, tests, environment information and external-asset metadata for the associated article on front-aware physics-informed neural networks for CO2--brine displacement fronts. It excludes all large tensors, checkpoints and native IC-FERST output. Processed and figure-source datasets are deposited in the linked Zenodo records.
 
 ## Verification boundary
 
