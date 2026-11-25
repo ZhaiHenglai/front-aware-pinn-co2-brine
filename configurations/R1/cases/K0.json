@@ -1,0 +1,21 @@
+{
+  "case": {
+    "t_ref_s": 31544.99609375,
+    "analysis_t_max_s": 31544.99609375,
+    "fv_dt_tilde": 0.0015850067138671875,
+    "u_in_m_s": 5.4e-05,
+    "k_ref_m2": 1e-14,
+    "name": "K0",
+    "data_pt": "${PINN_R1_DATA_ROOT}/K0/tables_cache_0_775_step1.pt",
+    "data_sha256": "2132a9be710e2f257ea397cd080654e689093d9c561be3edb5be1e471283e761",
+    "permeability": {
+      "kind": "grid_npz",
+      "path": "code/K/permeability/K_field_unique_grid.npz",
+      "sha256": "fd7c4ef13b7d0cd3d30d32b3f24fe6819f91e62d4657fe01769d3830a75f0a47"
+    },
+    "capillary": {
+      "model": "none"
+    }
+  },
+  "comment": "Archived Configuration K field (128^2 log-K projection of the reference mesh field)."
+}

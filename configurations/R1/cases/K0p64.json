@@ -1,0 +1,21 @@
+{
+  "case": {
+    "t_ref_s": 31544.99609375,
+    "analysis_t_max_s": 31544.99609375,
+    "fv_dt_tilde": 0.0015850067138671875,
+    "u_in_m_s": 5.4e-05,
+    "k_ref_m2": 1e-14,
+    "name": "K0p64",
+    "data_pt": "${PINN_R1_DATA_ROOT}/K0/tables_cache_0_775_step1.pt",
+    "data_sha256": "2132a9be710e2f257ea397cd080654e689093d9c561be3edb5be1e471283e761",
+    "permeability": {
+      "kind": "grid_npz",
+      "path": "${PINN_R1_DATA_ROOT}/K0proj/K0_lnK_projection_64.npz",
+      "sha256": "164fdfc9f8aab76e87e2fc40769fd89c57200e7197b13b9d3daf81920a1c2cc4"
+    },
+    "capillary": {
+      "model": "none"
+    }
+  },
+  "comment": "K0 reference data with the permeability re-projected to 64x64 by the archived extractor (code/K/tools/extract_k_field.py; 128x128 reproduces the archived field to 2e-16). R4-1 projection test. Projection NPZ SHA-256 prefix 164fdfc9f8aab76e (full value in data/K0proj/K0_projections.json)."
+}

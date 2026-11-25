@@ -1,0 +1,20 @@
+{
+  "case": {
+    "t_ref_s": 31544.99609375,
+    "analysis_t_max_s": 31544.99609375,
+    "fv_dt_tilde": 0.0015850067138671875,
+    "u_in_m_s": 5.4e-05,
+    "k_ref_m2": 1e-14,
+    "name": "H",
+    "data_pt": "${PINN_R1_DATA_ROOT}/H/tables_cache_0_723_step1.pt",
+    "data_sha256": "860a34106a7b420d052d754396b21cead229cc20d0df0d7efdd0fabbaa2d3c6f",
+    "permeability": {
+      "kind": "constant",
+      "k_m2": 1e-14
+    },
+    "capillary": {
+      "model": "none"
+    }
+  },
+  "comment": "Homogeneous H reference (IC-FERST, 8 ranks); archived manuscript training data."
+}

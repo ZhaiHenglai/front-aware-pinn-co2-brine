@@ -1,0 +1,48 @@
+{
+ "coolprop_version": "8.0.0",
+ "diagnostics": {
+  "coolprop_at_10mpa": 161.5272870975789,
+  "fit_nodes": 401,
+  "icferst_constant_below_10mpa": 161.53,
+  "max_abs_diff_vs_icferst_9_to_10mpa": 19.179110099940715,
+  "max_rel_err_drho_dp": 5.52732006831036e-07,
+  "max_rel_err_rho": 4.971522526986405e-09,
+  "validation_points": 4001
+ },
+ "fluid": "CO2",
+ "model": {
+  "basis": "chebyshev",
+  "coefficients": [
+   1.2839153057497708,
+   0.7668215970136977,
+   0.032092076660918574,
+   -0.0037450262475030283,
+   -0.0010471228311310966,
+   -5.0128467348074104e-05,
+   2.1199274659418423e-05,
+   4.664215795304167e-06,
+   1.2529232644662218e-07,
+   -1.339380395632352e-07,
+   -3.30734228195164e-08
+  ],
+  "degree": 10,
+  "endpoints": {
+   "hi": {
+    "drho_dp": 2.273397154724186e-05,
+    "rho": 335.6557254999334
+   },
+   "lo": {
+    "drho_dp": 1.668303948701803e-05,
+    "rho": 89.15507955648195
+   }
+  },
+  "extrapolation": "linear_c1",
+  "pressure_max_pa": 18000000.0,
+  "pressure_min_pa": 6000000.0,
+  "rho_ref_kg_m3": 161.5272870975789
+ },
+ "record_sha256": "868ce15b96d941dac5a5436d67340dbfeb498bff2db750ef8ff98e033b72c752",
+ "schema": "gse-r1-coolprop-chebyshev-c1-v1",
+ "source": "CoolProp PropsSI('D','T',T,'P',p,'CO2')",
+ "temperature_k": 400.0
+}

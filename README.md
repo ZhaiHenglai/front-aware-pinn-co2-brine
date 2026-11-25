@@ -11,3 +11,13 @@ Run `PYTHONDONTWRITEBYTECODE=1 python3 tools/smoke_code_only.py` for the no-larg
 ## Licensing and release status
 
 See `LICENSE.md`, `THIRD_PARTY_NOTICES.md`, `RELEASE_STATUS.md` and `ZENODO_RECORDS.md` for the licence scope, third-party notices, release state and external research objects.
+
+## Revision R1 (version 2.0.0)
+
+The revision code is in `code/R1` (see `code/R1/README_R1.md`) with case definitions in `configurations/R1`. A minimal example recomputes the principal H comparison from released checkpoints and evaluation references:
+
+```
+python examples/reproduce_H_N2_vs_N4.py --ref21 <ref21_H> --ckpt-root <checkpoint folder> --out <out> --device cpu
+```
+
+Expected: held-out front-band RMSE 0.0343 (N2) and 0.0361 (N4); N4 - N2 = +0.0018, higher in 8 of 8 seeds. Training a role uses `code/R1/pinn_gse_r1.py` with a run configuration (`PINN_R1_CONFIG`); `code/R1/slurm` has launchers.

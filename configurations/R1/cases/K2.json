@@ -1,0 +1,23 @@
+{
+  "case": {
+    "t_ref_s": 31544.99609375,
+    "analysis_t_max_s": 31544.99609375,
+    "fv_dt_tilde": 0.0015850067138671875,
+    "u_in_m_s": 5.4e-05,
+    "k_ref_m2": 1e-14,
+    "name": "K2",
+    "data_pt": "${PINN_R1_DATA_ROOT}/K2/tables_K2.pt",
+    "data_sha256": null,
+    "permeability": {
+      "kind": "grid_lnk_bin",
+      "path": "${PINN_R1_DATA_ROOT}/fields/K2_lnK_513.bin",
+      "n": 513,
+      "k_g_m2": 1e-14,
+      "sha256": "e68fa9965747350badb92c854ce25ef2c9ee4dcc0ca03791a0f7fac751d6f663"
+    },
+    "capillary": {
+      "model": "none"
+    }
+  },
+  "comment": "GRF lnK sigma 1.0, ell 0.25 m, seed 1002. Data package to be built from the 40-rank formal run."
+}

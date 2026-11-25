@@ -1,0 +1,33 @@
+{
+  "case": {
+    "t_ref_s": 31544.99609375,
+    "analysis_t_max_s": 15600.0,
+    "fv_dt_tilde": 0.0015850067138671875,
+    "u_in_m_s": 5.4e-05,
+    "k_ref_m2": 1e-14,
+    "name": "HPC",
+    "data_pt": "${PINN_R1_DATA_ROOT}/HPC/tables_HPC.pt",
+    "data_sha256": null,
+    "permeability": {
+      "kind": "constant",
+      "k_m2": 1e-14
+    },
+    "capillary": {
+      "model": "brooks_corey_icferst",
+      "entry_pa": 50000.0,
+      "a": 0.5,
+      "eps": 0.001,
+      "imbibition_pa": 0.0,
+      "phase": "phase1 (brine); CO2 pressure = brine pressure + Pc"
+    }
+  },
+  "overrides": {
+    "loss": {
+      "noflow_mode": "phase"
+    },
+    "arch": {
+      "s_input_map": "cos_noflow"
+    }
+  },
+  "comment": "H + Brooks-Corey Pc (C = 5e4 Pa, a = 0.5) as in IC-FERST Get_capPressure; T_ref as H, data to 15600 s. Saturation input (cos pi x, cos pi y, t) with the frozen P5 pressure map: zero normal flux of each phase on the walls (Pc included)."
+}

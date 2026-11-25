@@ -1,0 +1,20 @@
+{
+  "case": {
+    "t_ref_s": 15772.498046875,
+    "analysis_t_max_s": 15772.498046875,
+    "fv_dt_tilde": "data_median",
+    "u_in_m_s": 0.000108,
+    "k_ref_m2": 1e-14,
+    "name": "HQ2",
+    "data_pt": "${PINN_R1_DATA_ROOT}/HQ2/tables_HQ2.pt",
+    "data_sha256": null,
+    "permeability": {
+      "kind": "constant",
+      "k_m2": 1e-14
+    },
+    "capillary": {
+      "model": "none"
+    }
+  },
+  "comment": "Twice the injection rate. U_ref = U_in and T_ref = T_H/2 keep A_time identical to H."
+}
