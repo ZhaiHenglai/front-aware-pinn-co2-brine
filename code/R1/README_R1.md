@@ -58,4 +58,4 @@ PINN_R1_CONFIG=run.json python code/R1/pinn_gse_r1.py                        # f
 PINN_R1_DRYRUN=1 PINN_R1_CONFIG=run.json python code/R1/pinn_gse_r1.py       # setup and label records only
 ```
 
-Tests: `python code/R1/tests/test_r1_units.py`, then `python code/R1/tests/run_e2e.py <work_dir>`. The second script is the minimal reproduction example; it runs on a CPU in a few minutes.
+Tests: `python code/R1/tests/test_r1_units.py`, then `python code/R1/tests/run_e2e.py <work_dir>`. The second script is a synthetic end-to-end test; it runs on a CPU in a few minutes. The minimal reproduction example of the manuscript is `examples/reproduce_H_N2_vs_N4.py` (see the top-level README).
